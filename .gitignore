@@ -1,0 +1,18 @@
+# Служебные файлы 1С и Office
+*.cfl
+*.lck
+*.lgp
+*.lgf
+~$*
+*.tmp
+
+# Системные каталоги 1С
+1Cv8Log/
+1Cv8FTxt/
+1Cv8JobScheduler/
+1Cv8snc.1CD
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store
