@@ -87,11 +87,7 @@ base/
 └── 1Cv8.dt                     выгрузка информационной базы (1С:Предприятие)
 
 docs/
-└── images/                      скриншоты для README
-
-report/
-├── otchyot_smirnovkiu.docx      отчёт по работе
-└── otchyot_smirnovkiu.pdf       тот же отчёт в PDF
+└── images/                     скриншоты для README
 ```
 
 ## Как открыть базу
